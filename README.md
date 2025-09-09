@@ -3,18 +3,14 @@ Repo to compile all code and specifications for a Flash LiDAR system.
 
 Currently, BOM contains:
 
-Either a IMX459 or IMX479 ToF sensor
+An Mira050 Sensor
 
-905nm laser, including a collimating lens, homogenizer, and a diverging lens
+905nm laser, with a simple diverging lens.
 
-First Surface Mirror (2 cm x 4cm) 
+Wide angle lens for the sensor (M12)
 
-NEMA 17 stepper
+NVIDIA Jetson Nano Super Devkit for all computation
 
-Omron E6B2-CWZ6C 1000P/R Rotary Encoder
+Xillinx Artix-7 FPGA for control and preprocessing/allocation/collection of data
 
-TB6600 stepper driver
 
-Coral TPU for SLAM OD and FPGA for rest of SLAM.
-
-Probably a Teensy 4.1 or Raspberry Pi.
